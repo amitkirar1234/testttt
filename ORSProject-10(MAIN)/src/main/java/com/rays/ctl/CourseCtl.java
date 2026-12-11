@@ -9,7 +9,9 @@ import com.rays.form.CourseForm;
 import com.rays.service.CourseServiceInt;
 
 @RestController
-@RequestMapping(value = "Course")
+@RequestMapping("Course")
 public class CourseCtl extends BaseCtl<CourseForm, CourseDTO, CourseServiceInt> {
+	
+	//xsw4detfrgyuhijok,pol
 
 }
